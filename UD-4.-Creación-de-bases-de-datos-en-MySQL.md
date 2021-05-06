@@ -954,7 +954,7 @@ Puedes encontrar más información sobre números en punto fijo en la [documenta
 | **`DATETIME`**    | 8     | YYYY-MM-DD HH:MM:SS | 1000-01-01 00:00:00 | 9999-12-31 23:59:59 |
 | **`TIMESTAMP`**   | 4     | YYYY-MM-DD HH:MM:SS | 1970-01-01 00:00:00 | 2038-01-19 03:14:07 |
 | **`TIME`**        | 3     | HH:MM:SS            | -838:59:59          | 838:59:59           |
-| **`YEAR[(2|4)]`** | 1     | YY o YYYY           | YY: 70 (1970)       | YY: 69 (2069)       |
+| **`YEAR[(4)]`** | 1     | YY o YYYY           | YY: 70 (1970)       | YY: 69 (2069)       |
 |                   |       |                     | YYYY: 1901          | YYYY: 2155          |
 
 Puedes encontrar más información sobre fechas y tiempo en la [documentación oficial de MySQL](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-types.html).
